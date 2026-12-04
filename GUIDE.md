@@ -83,6 +83,6 @@ Clients don't chase you because they're worried about the work. They chase you b
 
 - **Do it yourself:** get client feedback in order next with the free skill "Every Revision, One List": https://ekaistone.com/training
 - **With me:** a Strategy Session, $750, 60 minutes to map what your clients need to see: https://ekaistone.com/strategy-session
-- **Done for you:** the Jupiter Portal System, a client portal built for your business. By quote. Builds start with the $150 Discovery Call: https://ekaistone.com/portal-system
+- **Done for you:** a Branded Client Hub, from $4,999. It's a client portal in your brand. Depending on the type, it leads each client to their next purchase or next problem, then gives them the product or onboarding steps that solve it. Builds start with the $150 Discovery Call: https://ekaistone.com/portal-system
 
 Free to use. (c) Jupiter Revenue Systems. Don't resell.
